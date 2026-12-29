@@ -12,19 +12,14 @@
     "url": "https://klarman.me",
     "email": "szymon@klarman.me",
     "name": "Szymon Klarman",
-    "worksFor": {
-       "@id": "http://epistemik.co"
-    },
     "knows": [
         {
             "@type": "Person",
-            "url": "http://www.few.vu.nl/~schlobac/",
             "name": "Stefan Schlobach",
             "sameAs": "http://www.wikidata.org/entity/Q57235666"
         },
         {
             "@type": "Person",
-            "url": "http://www.cs.vu.nl/~frank.van.harmelen/",
             "name": "Frank van Harmelen",
             "sameAs": "http://www.wikidata.org/entity/Q5490605"
         }
