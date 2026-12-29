@@ -6,9 +6,9 @@ article,
     box-sizing: border-box;
 }
 
-/* ::-webkit-scrollbar { 
+::-webkit-scrollbar { 
     display: none; 
-} */
+}
 
 .outer {
     position: absolute;
